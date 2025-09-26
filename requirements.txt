@@ -1,0 +1,31 @@
+# Dépendances Python pour le projet CouchDB
+
+# CouchDB
+couchdb==1.2
+requests==2.31.0
+
+# Data processing
+pandas==2.1.0
+numpy==1.24.3
+
+# Web framework
+flask==2.3.2
+flask-cors==4.0.0
+
+# Visualization
+plotly==5.15.0
+matplotlib==3.7.1
+seaborn==0.12.2
+
+# Jupyter
+jupyter==1.0.0
+ipykernel==6.23.0
+
+# Environment management
+python-dotenv==1.0.0
+
+# Date handling
+python-dateutil==2.8.2
+
+# HTTP requests
+urllib3==2.0.4
